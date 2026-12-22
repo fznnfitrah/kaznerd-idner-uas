@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-1075_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 1075/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Erik Tristanto
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : yang dengan terang-terangan atau di muka umum dan dengan tenaga bersama melakukan kekerasan terhadap orang atau barang
+Tuntutan KUHP     : pasal 262 ayat (1) UU RI No. 1 tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 11 (sebelas) bulan
+Putusan Pidana    : dengan terang-terangan atau di muka umum dan dengan tenaga bersama melakukan kekerasan terhadap orang
+Putusan Hukuman   : 6 (enam) bulan
+Tanggal Putusan   : 6 Agustus 2026
+Hakim Ketua       : Irlina, S.H., M.H.
+Hakim Anggota 1   : Ernawati Anwar, S.H., M.H.
+Hakim Anggota 2   : Sugeng Harsoyo, S.H., M.H.
+Panitera          : Ryan Afrilyansyah, S.H.
+Penuntut Umum     : Galih Riana Putra Intaran, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

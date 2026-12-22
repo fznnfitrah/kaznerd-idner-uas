@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-712_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 712/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : M NAWAWI Bin MOENASIKH (alm)
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : Pencurian dalam Keadaan Memberatkan
+Tuntutan KUHP     : Pasal 476 Juncto . Pasal 20 huruf c KUHP
+Tuntutan Hukuman  : 1 (Satu) Tahun dan 3 (Tiga) Bulan
+Putusan Pidana    : Turut Serta melakukan pencurian
+Putusan Hukuman   : 10 (sepuluh) bulan
+Tanggal Putusan   : 22 Juni 2026
+Hakim Ketua       : Agus Cakra Nugraha, S.H., M.H.
+Hakim Anggota 1   : Sarlota Marselina Suek, S.H.
+Hakim Anggota 2   : Gede Putra Astawa, S.H., M.H.
+Panitera          : Kristanto Haroan William Budi, S.H..
+Penuntut Umum     : Hasanudin Tandilolo,S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

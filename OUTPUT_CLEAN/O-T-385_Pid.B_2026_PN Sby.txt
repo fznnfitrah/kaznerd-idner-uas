@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-385_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 385/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : MOCHAMAD WILDAN, S.Kom, Bin SAUDI NASIR
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : meminta untuk dimasukkan keterangan palsu ke dalam suatu akta autentik mengenai suatu hal yang kebenarannya seharusnya dinyatakan oleh akta tersebut, dengan maksud untuk menggunakan atau meminta orang lain menggunakan seolah-olah keterangan tersebut sesuai dengan yang sebenarnya, jika penggunaan tersebut dapat menimbulkan kerugian
+Tuntutan KUHP     : Pasal 394 Undang- Undang Nomor 1 Tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 1 (satu) Tahun
+Putusan Pidana    : tindak pidana, “ Yang meminta untuk dimasukkan keterangan palsu ke dalam suatu akta autentik yang menimbulkan kerugian”
+Putusan Hukuman   : 5 (lima) bulan
+Tanggal Putusan   : 26 Mei 2026
+Hakim Ketua       : Alex Adam Faisal, S.H., M.H.
+Hakim Anggota 1   : Meilia Christina Mulyaningrum, S.H
+Hakim Anggota 2   : Erly Soelistyarini, S.H., M.Hum.
+Panitera          : Ika Yunia Ratnawati, S.H., M.H.
+Penuntut Umum     : Estik Dilla Rahmawati, S.H., M.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

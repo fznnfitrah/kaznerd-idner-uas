@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-844_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 844/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Sumitro
+Nama Terdakwa 2   : Agus Setiawan
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : pencurian dalam keadaan memberatkan
+Tuntutan KUHP     : -
+Tuntutan Hukuman  : 3 (tiga) tahun
+Putusan Pidana    : secara Bersama sama dan bersekutu melakukan Pencurian dengan pemberatan
+Putusan Hukuman   : 2 (dua) tahun dan 6 (enam) bulan
+Tanggal Putusan   : 13 Juli 2026
+Hakim Ketua       : Ratna Dianing Wulansari, S.H., M.H.
+Hakim Anggota 1   : Ferdinand Marcus Leander, S.H., M.H.
+Hakim Anggota 2   : I Made Yuliada, S.H., M.H.
+Panitera          : YANID INDRA HARJONO, SH., MH.
+Penuntut Umum     : Deddy Arisandi, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga; tuntutan_kuhp: amar Tuntutan nomor 1 tidak memuat Pasal KUHP

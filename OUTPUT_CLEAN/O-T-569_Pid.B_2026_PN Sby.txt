@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-569_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 569/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Eka Wahyuni Binti Dakri
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : penggelapan dalam jabatan sebagai perbuatan berlanjut
+Tuntutan KUHP     : Pasal 488 Jo. Pasal 126 ayat (1) Undang-Undang No. 1 Tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 1 (satu) tahun dan 4 (empat) bulan
+Putusan Pidana    : penggelapan dalam jabatan sebagai perbuatan berlanjut
+Putusan Hukuman   : 1 (satu) tahun dan 2 (dua) bulan
+Tanggal Putusan   : 18 Mei 2026
+Hakim Ketua       : Erly Soelistyarini, S.H., M.Hum.
+Hakim Anggota 1   : Meilia Christina Mulyaningrum, S.H.
+Hakim Anggota 2   : Wiyanto, S.H., M.H.
+Panitera          : Erna Puji Lestari, S.H.
+Penuntut Umum     : Ni Putu Wimar Maharani, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

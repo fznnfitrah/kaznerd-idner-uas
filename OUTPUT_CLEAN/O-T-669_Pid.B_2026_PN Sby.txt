@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-669_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 669/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : YUSUF Bin ASMAD AZIZ
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : secara melawan hukum memiliki suatu barang yang sebagian atau seluruhnya milik orang lain, yang ada dalam kekuasaannya bukan
+Tuntutan KUHP     : Pasal 486 KUHP
+Tuntutan Hukuman  : 5 (Lima) bulan
+Putusan Pidana    : Penggelapan dalam keluarga
+Putusan Hukuman   : 4 (empat) bulan
+Tanggal Putusan   : 11 Mei 2026
+Hakim Ketua       : Purnomo Hadiyarto, S.H.
+Hakim Anggota 1   : Safruddin, S.H., M.H.
+Hakim Anggota 2   : Hj. Satyawati Yun Irianti, S.H., M.Hum.
+Panitera          : Alarico De Jesus, S.H.
+Penuntut Umum     : Yustus One Simus Parlindungan, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

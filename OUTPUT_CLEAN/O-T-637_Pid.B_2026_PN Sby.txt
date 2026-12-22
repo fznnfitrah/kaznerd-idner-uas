@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-637_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 637/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : MOCH.BAKRI BIN ASMAT
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : mengambil barang sesuatu, yang sebagian atau seluruhnya milik orang lain, dengan maksud untuk dimiliki secara melawan hukum
+Tuntutan KUHP     : Pasal 362 KUHP
+Tuntutan Hukuman  : 2 (dua) tahun
+Putusan Pidana    : ”Pencurian”
+Putusan Hukuman   : 1 (Satu) tahun dan 8 (Delapan) bulan
+Tanggal Putusan   : 18 Juni 2026
+Hakim Ketua       : Irlina, S.H., M.H.
+Hakim Anggota 1   : Ernawati Anwar, S.H., M.H.
+Hakim Anggota 2   : Cokia Ana Pontia Oppusunggu, S.H., M.H.
+Panitera          : Didik Dwi Riyanto, S.H., M.H.
+Penuntut Umum     : Cahya Agmelya Sayu Nilam MG, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

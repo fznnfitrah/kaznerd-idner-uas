@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-563_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 563/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : FAADILLAH FIRMAN MUHAMAD bin LUHUR MARTADI SETIAWAN
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : mengambil suatu barang yang sebagian atau seluruhnya milik orang lain, dengan maksud untuk dimiliki secara melawan hukum, secara bersama-sama dan bersekutu
+Tuntutan KUHP     : Pasal 477 ayat (1) huruf g Undang-undang Nomor 1 Tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 1 (satu) tahun 6 (enam) bulan
+Putusan Pidana    : Pencurian dalam keadaan memberatkan
+Putusan Hukuman   : 1 (satu) tahun
+Tanggal Putusan   : 18 Mei 2026
+Hakim Ketua       : MUHAMMAD ZULQARNAIN, SH.MH.
+Hakim Anggota 1   : Dr. NURNANINGSIH AMRIANI, SH.MH.
+Hakim Anggota 2   : RIDA NUR KARIMA, SH.MHum.
+Panitera          : YOELIATI, S.Sos, MSi.
+Penuntut Umum     : CAHYA AGMELYA SAYU NILAM MG, SH
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

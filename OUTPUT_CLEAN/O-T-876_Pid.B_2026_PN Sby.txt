@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-876_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (3/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 876/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Hartono bin Sungkono
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : -
+Tuntutan KUHP     : -
+Tuntutan Hukuman  : -
+Putusan Pidana    : -
+Putusan Hukuman   : -
+Tanggal Putusan   : 15 Juni 2026
+Hakim Ketua       : -
+Hakim Anggota 1   : -
+Hakim Anggota 2   : -
+Panitera          : -
+Penuntut Umum     : -
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga; tuntutan_pidana: amar Tuntutan nomor 1 tidak memuat perbuatan yang dapat dipisahkan; tuntutan_kuhp: amar Tuntutan nomor 1 tidak memuat Pasal KUHP; tuntutan_hukuman: amar Tuntutan nomor 2 tidak memuat durasi sesudah 'selama'; putusan_pidana: amar MENGADILI nomor 1 tidak memuat perbuatan yang dapat dipisahkan; putusan_hukuman: amar MENGADILI nomor 2 tidak memuat durasi sesudah 'selama'; hakim_ketua: nama sebelum 'Hakim Ketua' tidak ditemukan di penutup; hakim_anggota_1: daftar 'masing-masing sebagai Hakim Anggota' tidak ditemukan (misalnya hakim tunggal); hakim_anggota_2: anggota kedua tidak ditemukan (misalnya hakim tunggal); panitera: pola 'dibantu oleh ... Panitera Pengganti' tidak ditemukan; penuntut_umum: nama sebelum 'Penuntut Umum' tidak ditemukan di penutup

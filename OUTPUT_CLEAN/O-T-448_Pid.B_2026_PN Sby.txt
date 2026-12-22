@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-448_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (12/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 448/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Akbar Maulana Safii Bin Imam Safii
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : yang melakukan penganiayaan
+Tuntutan KUHP     : -
+Tuntutan Hukuman  : 10 (sepuluh) bulan
+Putusan Pidana    : Penganiayaan
+Putusan Hukuman   : 6 (enam) bulan
+Tanggal Putusan   : 21 Mei 2026
+Hakim Ketua       : Rida Nur Karima, S.H., M.Hum.
+Hakim Anggota 1   : Dr. Nurnaningsih Amriani, S.H., M.H.
+Hakim Anggota 2   : Muhammad Zulqarnain, S.H., M.H.
+Panitera          : Andi Setyawan, S.H.
+Penuntut Umum     : Dzulkifli Nento, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga; tuntutan_kuhp: amar Tuntutan nomor 1 tidak memuat Pasal KUHP

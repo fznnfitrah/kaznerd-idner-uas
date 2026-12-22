@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-736_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 736/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Bayu Wicaksono Bin Suroto
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : Yang melakukan pencurian yang didahului, disertai, atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang, dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan, untuk memungkinkan dirinya sendiri atau orang lain untuk tetap menguasai barang yang dicurinya, pada malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya, di jalan umum, atau di dalam kendaraan angkutan umum yang sedang berjalan, pencurian dengan cara merusak, membongkar, memotong, memecah, memanjat, memakai anak kunci palsu, atau memakai pakaian jabatan palsu, untuk masuk ke tempat melakukan tindak pidana atau sampai pada barang yang diambil, secara bersama-sama dan bersekutu, terjadi perbarengan beberapa Tindak Pidana yang harus dipandang sebagai Tindak Pidana yang berdiri sendiri
+Tuntutan KUHP     : Pasal 479 ayat (2) huruf (a), (b) dan (d) KUHP
+Tuntutan Hukuman  : 4 (empat) tahun
+Putusan Pidana    : Pencurian dengan keadaan memberatkan
+Putusan Hukuman   : 2 (dua) tahun dan 3 (tiga) bulan
+Tanggal Putusan   : 14 Juli 2026
+Hakim Ketua       : Ida Ayu Widyarini, S.H., M.Hum.
+Hakim Anggota 1   : Nugrahini Meinastiti, S.H.
+Hakim Anggota 2   : Muhamad Salam Giribasuki, S.H.
+Panitera          : Andi Setyawan, S.H.
+Penuntut Umum     : Mukhammad Tismandico Ilham Zulfikar, S.H
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

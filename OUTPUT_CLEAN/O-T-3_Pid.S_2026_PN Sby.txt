@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-3_Pid.S_2026_PN Sby.txt
+Jenis Dokumen : lainnya
+Status        : sebagian (4/6 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 3/Pid.S/2026/PN Sby
+Nama Terdakwa 1   : -
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : -
+Tuntutan KUHP     : -
+Tuntutan Hukuman  : -
+Putusan Pidana    : -
+Putusan Hukuman   : -
+Tanggal Putusan   : 21 Mei 2026
+Hakim Ketua       : Gede Putra Astawa, S.H., M.H.
+Hakim Anggota 1   : -
+Hakim Anggota 2   : -
+Panitera          : Nolly Kurniawati, S.T., S.H.
+Penuntut Umum     : -
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_1: tidak berlaku untuk dokumen lainnya; nama_terdakwa_2: tidak berlaku untuk dokumen lainnya; nama_terdakwa_3: tidak berlaku untuk dokumen lainnya; tuntutan_pidana: tidak berlaku untuk dokumen lainnya; tuntutan_kuhp: tidak berlaku untuk dokumen lainnya; tuntutan_hukuman: tidak berlaku untuk dokumen lainnya; putusan_pidana: tidak berlaku untuk dokumen lainnya; putusan_hukuman: tidak berlaku untuk dokumen lainnya; hakim_anggota_1: daftar 'masing-masing sebagai Hakim Anggota' tidak ditemukan (misalnya hakim tunggal); hakim_anggota_2: anggota kedua tidak ditemukan (misalnya hakim tunggal); penuntut_umum: tidak berlaku untuk dokumen lainnya

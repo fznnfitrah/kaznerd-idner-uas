@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-483_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (14/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 483/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Rifai bin Basori
+Nama Terdakwa 2   : Rianto bin Pakwar
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : Yang melakukan pencurian yang didahului, disertai atau diikuti dengan kekerasan atau ancaman kekerasan terhadap orang, dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan, untuk memungkinkan dirinya sendiri atau orang lain untuk tetap menguasai barang yang dicurinya, secara bersama-sama dan bersekutu
+Tuntutan KUHP     : Pasal 479 ayat (2) huruf d KUHP
+Tuntutan Hukuman  : Terdakwa I RIFAI BIN BASORI 2 (Dua) Tahun dan 6 (Enam) Bulan
+Putusan Pidana    : BERSAMA-SAMA MELAKUKAN PENCURIAN DENGAN KEKERASAN
+Putusan Hukuman   : 2 (dua) tahun dan 6 (enam) bulan
+Tanggal Putusan   : 21 Mei 2026
+Hakim Ketua       : Teguh Santoso, S.H.
+Hakim Anggota 1   : Betsji Siske Manoe, S.H., M.H.
+Hakim Anggota 2   : Ristanti Rahim, S.H., M.H.
+Panitera          : Lina Nurwidiyati, S.H., M.H.
+Penuntut Umum     : Rene Anggara, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

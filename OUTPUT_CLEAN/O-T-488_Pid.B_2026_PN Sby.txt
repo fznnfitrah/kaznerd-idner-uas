@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-488_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (11/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 488/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Rizky Sanusih Arinanda Bin Sanjaya Ariadi Hartono (alm)
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : “ Setiap orang yang melawan hukum memiliki suatu barang yang sebagian atau seluruhnya milik orang lain, yang ada dalam ”, kekuasaannya bukan
+Tuntutan KUHP     : -
+Tuntutan Hukuman  : 2 (dua) tahun 6 (enam) bulan
+Putusan Pidana    : -
+Putusan Hukuman   : 2 (dua) tahun
+Tanggal Putusan   : 21 Mei 2026
+Hakim Ketua       : Dra. Susanti Arsi Wibawani, S.H., M.H.
+Hakim Anggota 1   : Teguh Santoso, S.H.
+Hakim Anggota 2   : Betsji Siske Manoe, S.H., M.H.
+Panitera          : Rizky Wirianto, S.H., M.H.
+Penuntut Umum     : Dzulkifli Nento, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga; tuntutan_kuhp: amar Tuntutan nomor 1 tidak memuat Pasal KUHP; putusan_pidana: amar MENGADILI nomor 1 tidak memuat perbuatan yang dapat dipisahkan

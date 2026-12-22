@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-484_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (12/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 484/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : ACHMAD SAFIUDIN BIN MAT ROMLI (ALM)
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : Mengambil suatu barang yang sebagian atau seluruhnya milik orang lain, dengan maksud untuk dimiliki secara melawan hukum, pencurian ternak atau barang yang merupakan sumber mata pencaharian atau sumber nafkah utama seseorang, pada malam dalam suatu rumah atau dalam pekarangan tertutup yang dilakukan oleh orang yang adanya disitu tidak diketahui atau dikehendaki oleh orang yang berhak, secara bersama sama dan bersekutu
+Tuntutan KUHP     : -
+Tuntutan Hukuman  : 2 (Dua) Tahun dan 3 (Tiga) Bulan
+Putusan Pidana    : pencurian dalam keadaan memberatkan
+Putusan Hukuman   : 1 (satu) Tahun dan 6 (enam) bulan
+Tanggal Putusan   : 20 Mei 2026
+Hakim Ketua       : Agus Cakra Nugraha, S.H., M.H.
+Hakim Anggota 1   : I Gede Putra Astawa, S.H., M.H.
+Hakim Anggota 2   : Sarlota Marselina Suek, S.H.
+Panitera          : Niken Damayanti, S.H.
+Penuntut Umum     : Rene Anggar,S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga; tuntutan_kuhp: amar Tuntutan nomor 1 tidak memuat Pasal KUHP

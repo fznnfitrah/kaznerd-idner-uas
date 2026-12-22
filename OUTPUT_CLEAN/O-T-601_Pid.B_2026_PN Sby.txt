@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-601_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 601/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Samuel Ardi Kristanto
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : dengan terang-terangan atau dimuka umum dan dengan tenaga bersama melakukan kekerasan terhadap orang dan menggerakkan orang lain supaya melakukan Tindak Pidana dengan cara memberi atau menjanjikan sesuatu secara melawan hukum menghancurkan atau membuat tidak dapat dipakai bangunan gedung yang sebagian atau seluruhnya milik orang lain
+Tuntutan KUHP     : Pasal 262 Ayat (1) Undang-Undang Nomor : 1 Tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 4 (Empat) tahun
+Putusan Pidana    : dengan tenaga bersama melakukan kekerasan terhadap orang dan menggerakkan orang lain untuk melakukan Tindak Pidana secara melawan hukum menghancurkan bangunan gedung milik orang lain
+Putusan Hukuman   : 3 (tiga) tahun dan 10 (sepuluh) bulan
+Tanggal Putusan   : 30 Juni 2026
+Hakim Ketua       : S. Pujiono, S.H. , M.Hum.
+Hakim Anggota 1   : Edi Saputra Pelawi, S.H., M.H.
+Hakim Anggota 2   : Muhammad Yusuf Karim, S.H., M.Hum.
+Panitera          : Dr. Ida Bagus Putu Widnyana, SH., MH., Dkk.
+Penuntut Umum     : S. Pujiono, S.H. , M.Hum.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

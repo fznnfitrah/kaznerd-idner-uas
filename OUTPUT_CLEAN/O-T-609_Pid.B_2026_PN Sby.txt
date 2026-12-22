@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-609_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 609/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Fais Sobby Andika BIN Kasmuri
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : ”Penipuan”
+Tuntutan KUHP     : Pasal 492 KUHP
+Tuntutan Hukuman  : 1 (satu) tahun dan 6 (enam) bulan
+Putusan Pidana    : PENIPUAN
+Putusan Hukuman   : 1 Tahun dan 4 (empat) bulan
+Tanggal Putusan   : 20 Mei 2026
+Hakim Ketua       : Sagung Bunga Mayasaputri Antara, S.H.
+Hakim Anggota 1   : S. Pujiono, S.H., M.Hum.
+Hakim Anggota 2   : Muhammad Yusuf Karim, S.H., M.Hum.
+Panitera          : Asep Priyatno, S.H., M.H.
+Penuntut Umum     : Hasanudin Tandilolo, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

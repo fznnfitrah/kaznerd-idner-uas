@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-532_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (11/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 532/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : NUR KHOLIS BIN SODIKIN
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : yang menggunakan kesempatan main judi yang diadakan tanpa izin
+Tuntutan KUHP     : -
+Tuntutan Hukuman  : -
+Putusan Pidana    : Menggunakan kesempatan main judi yang diadakan tanpa izin
+Putusan Hukuman   : 8 (delapan) bulan
+Tanggal Putusan   : 2 Juni 2026
+Hakim Ketua       : Safruddin, S.H., M.H.
+Hakim Anggota 1   : Hj. Satyawati Yun Irianti, S.H., M.Hum.
+Hakim Anggota 2   : Muhammad Sukamto, S.H., M.H.
+Panitera          : Dhany Eko Prasetyo, SE., SH., M.M., M.Hum.
+Penuntut Umum     : Irfan Adi Prasetya, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga; tuntutan_kuhp: amar Tuntutan nomor 1 tidak memuat Pasal KUHP; tuntutan_hukuman: amar Tuntutan nomor 2 tidak memuat durasi sesudah 'selama'

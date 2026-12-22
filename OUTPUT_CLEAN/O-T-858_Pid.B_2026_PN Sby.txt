@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-858_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (12/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 858/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Muhammad Arsyi Arta Zaula Bin Mochamad Choirul
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : MOCHAMAD CHOIRUL mengambil suatu barang yang sebagian atau seluruhnya milik orang lain, dengan maksud untuk dimiliki secara melawan hukum, yang dilakukan pada malam hari dalam suatu rumah atau dalam pekarangan tertutup yang ada rumahnya, dengan cara merusak, membongkar, memotong, memecah, memanjat, memakai anak kunci palsu, menggunakan perintah palsu, atau memakai pakaian jabatan palsu, untuk masuk ke tempat melakukan tindak pidana atau sampai pada barang yang diambil
+Tuntutan KUHP     : -
+Tuntutan Hukuman  : 1 (satu) tahun
+Putusan Pidana    : MOCHAMAD CHOIRUL Pencurian dalam keadaan memberatkan
+Putusan Hukuman   : 1 (satu) tahun 10 (sepuluh) bulan
+Tanggal Putusan   : 30 Juni 2026
+Hakim Ketua       : Sarlota Marselina Suek, S.H.
+Hakim Anggota 1   : Agus Cakra Nugraha, S.H., M.H.
+Hakim Anggota 2   : Gede Putra Astawa, S.H., M.H.
+Panitera          : Kristanto Haroan William Budi, S.H.
+Penuntut Umum     : Vinza Buananda Wijayanti, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga; tuntutan_kuhp: amar Tuntutan nomor 1 tidak memuat Pasal KUHP

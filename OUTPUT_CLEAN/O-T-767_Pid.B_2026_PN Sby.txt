@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-767_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 767/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : ANDRI PURNOMO alias AMBON Bin JUARI
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : pencurian dengan kekerasan
+Tuntutan KUHP     : pasal 479 ayat (2) huruf (a), (d) dalam UU. RI No.1 tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 2 (dua) tahun dan 8 (delapan) bulan
+Putusan Pidana    : Pencurian dengan kekerasan
+Putusan Hukuman   : 2 (dua) Tahun dan 6 (enam) Bulan
+Tanggal Putusan   : 18 Juni 2026
+Hakim Ketua       : Sugeng Harsoyo, S.H. M.H.
+Hakim Anggota 1   : Irlina, S.H., M.H.
+Hakim Anggota 2   : Ernawati Anwar, S.H., M.H.
+Panitera          : Maria Nur’aeni, S.H.
+Penuntut Umum     : Fathol Rasyid, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

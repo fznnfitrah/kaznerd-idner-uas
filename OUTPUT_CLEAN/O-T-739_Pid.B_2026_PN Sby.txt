@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-739_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 739/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : BAMBANG HARIANTO Bin SAMIJAN
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : telah mengambil barang sesuatu yang seluruhnya atau sebagian kepunyaan orang lain dengan maksud untuk di miliki secara melawan hukum, yang mana beberapa perbuatan dipandang sebagai perbuatan berlanjut
+Tuntutan KUHP     : Pasal 476 KUHP
+Tuntutan Hukuman  : 1 (satu) tahun
+Putusan Pidana    : Pencurian Secara Terus Menerus Sebagai Perbuatan Yang Dilanjutkan
+Putusan Hukuman   : 8 (delapan) bulan
+Tanggal Putusan   : 11 Juni 2026
+Hakim Ketua       : Rudito Surotomo, S.H., M.H.
+Hakim Anggota 1   : Ida Ayu Widyarini, S.H., M.Hum.
+Hakim Anggota 2   : Nugrahini Meinastiti, S.H.
+Panitera          : Hakim Anggota Nugrahini Meinastiti, S.H.
+Penuntut Umum     : Tendik Wicaksono, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

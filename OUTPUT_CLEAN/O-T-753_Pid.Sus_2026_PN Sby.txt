@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-753_Pid.Sus_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (14/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 753/Pid.Sus/2026/PN Sby
+Nama Terdakwa 1   : Alif Izma Hanafi Bin Ismail
+Nama Terdakwa 2   : Gabriel Aksi Rizkyan Syah Bin Aklim
+Nama Terdakwa 3   : Muhammad Chaerul Andrian Bin Ariyanto
+Tuntutan Pidana   : “ turut serta melakukan tindak pidana yang memproduksi atau mengedarkan sediaan farmasi dan / atau alat kesehatan yang tidak memenuhi standar dan / atau persyaratan keamanan, khasiat / kemanfaatan dan mutu
+Tuntutan KUHP     : -
+Tuntutan Hukuman  : 3 (tiga) tahun
+Putusan Pidana    : tidak memenuhi standard dan / atau persyaratan keamanan, khasiat/ “
+Putusan Hukuman   : 3 (tiga) tahun
+Tanggal Putusan   : 6 Juli 2026
+Hakim Ketua       : Muhammad Yusuf Karim, S.H., M.Hum.
+Hakim Anggota 1   : Edi Saputra Pelawi, S.H., M.H.
+Hakim Anggota 2   : S. Pujiono, S.H., M.Hum.
+Panitera          : Sigit Nugroho, S.H.
+Penuntut Umum     : Damang Anubowo, S.E., S.H., M.H.
+------------------------------------------------------------
+Catatan Kosong:
+tuntutan_kuhp: amar Tuntutan nomor 1 tidak memuat Pasal KUHP

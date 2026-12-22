@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-553_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 553/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Achmad Agus Hariyanto
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : Penggelapan dalam jabatan yang dilakukan secara bersama sama, dan berlanjut
+Tuntutan KUHP     : Pasal 488 Jo Pasal 20 huruf a dan d jo Pasal 126 ayat (1) UU RI No 1 tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 4 (empat) tahun dan 6 (enam) bulan
+Putusan Pidana    : Penggelapan yang behubungan dengan pekerjaan yang dilakukan secara bersama-sama dan berlanjut
+Putusan Hukuman   : 4 (empat) tahun dan 4 (empat) bulan
+Tanggal Putusan   : 2 Juni 2026
+Hakim Ketua       : Edi Saputra Pelawi, S.H., M.H.
+Hakim Anggota 1   : S. Pujiono, S.H., M.Hum.
+Hakim Anggota 2   : Sagung Bunga Mayasaputri Antara, S.H.
+Panitera          : Asep Priyatno, S.H., M.H.
+Penuntut Umum     : Agus Budiarto, S.H., M.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

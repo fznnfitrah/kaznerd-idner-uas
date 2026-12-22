@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-646_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 646/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Dico Prayogo Bin Naim
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : membeli, menawarkan, menyewa, menukarkan, menerima jaminan atau gadai, menerima hadiah atau untuk menarik keuntungan, menjual, menyewakan, menukarkan, menggadaikan, mengangkut, menyimpan atau menyembunyikan suatu benda yang diketahui atau patut diduga bahwa benda tersebut diperoleh dari
+Tuntutan KUHP     : Pasal 591 huruf a Undang- Tindak Pidana Undang No. 1 Tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 8 (delapan) bulan
+Putusan Pidana    : penadahan
+Putusan Hukuman   : 6 (enam) bulan
+Tanggal Putusan   : 19 Mei 2026
+Hakim Ketua       : Ratna Dianing Wulansari, S.H., M.H.
+Hakim Anggota 1   : Ni Putu Sri Indayani, S.H., M.H.
+Hakim Anggota 2   : I Made Yuliada, S.H., M.H.
+Panitera          : Achmad Sofwan Mustafiddin, S.H., M.H.
+Penuntut Umum     : Ni Putu Wimar Maharani, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

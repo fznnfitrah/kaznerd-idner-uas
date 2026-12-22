@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-692_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 692/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : MITTA AGUSTINA
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : (Penipuan)
+Tuntutan KUHP     : Pasal 492 Jo.Pasal 126 UU RI No.1 Tahun 2023 Tentang KUHP
+Tuntutan Hukuman  : 2 (dua) tahun 7 (tujuh) bulan
+Putusan Pidana    : Penipuan yang dilakukan secara berlanjut
+Putusan Hukuman   : 2 (dua) tahun
+Tanggal Putusan   : 20 Juli 2026
+Hakim Ketua       : MUHAMMAD ZULQARNAIN, SH.MH.
+Hakim Anggota 1   : ABU ACHMAD SIDQI AMSYA, SH.
+Hakim Anggota 2   : RIDA NUR KARIMA, SH.MHum.
+Panitera          : ACHMAD FAJARISMAN, SKom.SH.MH.
+Penuntut Umum     : HAJITA CAHYO NUGROHO, SH
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

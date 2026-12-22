@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-716_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (12/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 716/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : EDI SUBAGIYO bin alm. KADIS
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : ” pencurian ”
+Tuntutan KUHP     : -
+Tuntutan Hukuman  : 1 (satu) tahun dan 6 (enam) bulan
+Putusan Pidana    : ” Pencurian ”
+Putusan Hukuman   : 1 (satu) tahun
+Tanggal Putusan   : 2 Juni 2026
+Hakim Ketua       : Ega Shaktiana, S.H., M.H.
+Hakim Anggota 1   : Sih Yuliarti, S.H.
+Hakim Anggota 2   : Silfi Yanti Zulfia, S.H., M.H..
+Panitera          : Nurul Evarani, S.H., M.H
+Penuntut Umum     : Anggraini, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga; tuntutan_kuhp: amar Tuntutan nomor 1 tidak memuat Pasal KUHP

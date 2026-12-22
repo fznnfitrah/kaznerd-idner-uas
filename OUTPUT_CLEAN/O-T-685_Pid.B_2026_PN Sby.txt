@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-685_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (14/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 685/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : BILI CATANA NUR AEN Bin ACENG NURHAYAT
+Nama Terdakwa 2   : RYAN ERLANGGA Bin GEGE WIDI
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : Pencurian dalam keadaan memberatkan
+Tuntutan KUHP     : Pasal 477 ayat (1) huruf g undang-undang RI Nomor 1 tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 2 (dua) tahun dan 6 (enam) bulan
+Putusan Pidana    : “Pencurian dalam keadaan memberatkan“
+Putusan Hukuman   : 2 (dua) tahun
+Tanggal Putusan   : 3 Juni 2026
+Hakim Ketua       : Ni Putu Sri Indayani, S.H., M.H.
+Hakim Anggota 1   : Ferdinand Marcus Leander, S.H., M.H.
+Hakim Anggota 2   : Ratna Dianing Wulansari, S.H., M.H.
+Panitera          : Duta Mellia, S.H.
+Penuntut Umum     : Duta Mellia, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-599_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (10/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 599/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Riandy Sudrajat Bin Hendrik
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : ” perjudian ”
+Tuntutan KUHP     : -
+Tuntutan Hukuman  : 1 (satu) tahun dan 6 (enam) bulan
+Putusan Pidana    : -
+Putusan Hukuman   : -
+Tanggal Putusan   : 19 Mei 2026
+Hakim Ketua       : Rida Nur Karima, S.H., M.Hum.
+Hakim Anggota 1   : Dr. Nurnaningsih Amriani, S.H., M.H.
+Hakim Anggota 2   : Abu Achmad Sidqi Amsya, S.H.
+Panitera          : Yoeliati, S.Sos., M.Si.
+Penuntut Umum     : Anggraini, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga; tuntutan_kuhp: amar Tuntutan nomor 1 tidak memuat Pasal KUHP; putusan_pidana: amar MENGADILI nomor 1 tidak memuat perbuatan yang dapat dipisahkan; putusan_hukuman: amar MENGADILI nomor 2 tidak memuat durasi sesudah 'selama'

@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-587_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 587/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Moh. Romli Bin Samin (alm)
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : Penipuan
+Tuntutan KUHP     : Pasal 492 KUHP
+Tuntutan Hukuman  : 2 (dua) tahun
+Putusan Pidana    : Penipuan
+Putusan Hukuman   : 1 (satu) tahun dan 6 (enam) bulan
+Tanggal Putusan   : 2 Juni 2026
+Hakim Ketua       : Erly Soelistyarini, S.H., M.Hum.
+Hakim Anggota 1   : Alex Adam Faisal, S.H, M.H.
+Hakim Anggota 2   : Wiyanto, S.H., M.H.
+Panitera          : Erna Puji Lestari, S.H.
+Penuntut Umum     : Parlindungan Tua Manullang, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-1020_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (12/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 1020/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : David Bawon Pristiyanto Bin Agus Warsito (alm)
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : yang mengambil suatu barang yang sebagian atau seluruhnya milik orang lain, dengan maksud untuk dimiliki secara melawan hukum, melakukan pencurian yang didahului, disertai, atau diikuti dengan Kekerasan atau Ancaman Kekerasan terhadap orang, dengan maksud untuk mempersiapkan atau mempermudah pencurian atau dalam hal tertangkap tangan, untuk memungkinkan dirinya sendiri atau orang lain untuk tetap menguasai barang yang dicurinya, pada malam dalam sebuah rumah atau pekarangan tertutup yang ada rumahnya, di jalan umum, atau di dalam kendaraan angkutan umum yang sedang berjalan, secara bersama-sama dan bersekutu
+Tuntutan KUHP     : -
+Tuntutan Hukuman  : 3 (tiga) Tahun 6 (enam) Bulan
+Putusan Pidana    : “Pencurian dengan keadaan memberatkan“
+Putusan Hukuman   : 3 (tiga) tahun dan 6 (enam) bulan
+Tanggal Putusan   : 29 Juli 2026
+Hakim Ketua       : Dr. Nur Kholis, S.H., M.H.
+Hakim Anggota 1   : Irlina, S.H., M.H
+Hakim Anggota 2   : Cokia Ana Pontia O, S.H., M.H.
+Panitera          : Rini Susanti, S.E., S.H.
+Penuntut Umum     : Wicaksono Subekti Rohman, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga; tuntutan_kuhp: amar Tuntutan nomor 1 tidak memuat Pasal KUHP

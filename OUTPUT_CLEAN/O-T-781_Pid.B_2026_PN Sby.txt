@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-781_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (11/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 781/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Eko Susanto Bin Kuseri
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : perjudian online “ yang menggunakan kesempatan main judi yang ”
+Tuntutan KUHP     : -
+Tuntutan Hukuman  : 1 (satu) tahun dan 6 (enam) bulan
+Putusan Pidana    : tanpa ijin mempergunakan kesempatan main judi
+Putusan Hukuman   : 1 (satu) tahun
+Tanggal Putusan   : -
+Hakim Ketua       : Dra. Susanti Arsi Wibawani, S.H., M.H.
+Hakim Anggota 1   : Betsji Siske Manoe, S.H., M.H.
+Hakim Anggota 2   : Muhammad Sukamto, S.H., M.H.
+Panitera          : Akhiruli Tridososasi, S.H.
+Penuntut Umum     : Ida Bagus Made Adi Suputra, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga; tuntutan_kuhp: amar Tuntutan nomor 1 tidak memuat Pasal KUHP; tanggal_putusan: tanggal 'pada hari ..., tanggal ...' tidak ditemukan di penutup

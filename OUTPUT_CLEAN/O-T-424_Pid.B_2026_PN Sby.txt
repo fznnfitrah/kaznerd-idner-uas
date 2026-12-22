@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-424_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 424/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Wiwit Yuwono bin Paidi (Alm)
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : ”Menggunakan kesempatan main judi yang diadakan tanpa izin”
+Tuntutan KUHP     : Pasal 427 UU No. 1 Tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 1 (satu) Tahun dan 6 (enam) bulan
+Putusan Pidana    : Menggunakan kesempatan main judi yang diadakan tanpa izin
+Putusan Hukuman   : 1 (satu) tahun
+Tanggal Putusan   : 15 Juni 2026
+Hakim Ketua       : Teguh Santoso, S.H.
+Hakim Anggota 1   : Dra. Susanti Arsi Wibawani, S.H., M.H.
+Hakim Anggota 2   : Ristanti Rahim, S.H., M.H.
+Panitera          : Lina Nurwidiyati, S.H., M.H.
+Penuntut Umum     : Justica Heru Violagita, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

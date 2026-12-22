@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-786_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (12/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 786/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : NUR HASANNAH PRASETYA Binti DJOKO PRASETYO
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : tindak “Pencurian dalam Keadaan Memberatkan”
+Tuntutan KUHP     : Pasal 477 ayat (1) huruf g Jo. Pasal 126 ayat (1) KUHP
+Tuntutan Hukuman  : -
+Putusan Pidana    : ”
+Putusan Hukuman   : 2 (dua) tahun dan 6 (enam) bulan
+Tanggal Putusan   : 14 Juli 2026
+Hakim Ketua       : Purnomo Hadiyarto, S.H.
+Hakim Anggota 1   : Ristanti Rahim, S.H., M.H.
+Hakim Anggota 2   : Safruddin, S.H., M.H.
+Panitera          : Endang Kusrini, S.H.
+Penuntut Umum     : Hasanudin Tandilolo, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga; tuntutan_hukuman: amar Tuntutan nomor 2 tidak memuat durasi sesudah 'selama'

@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-792_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 792/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Zeth Fariez Bin Abdul Rahman
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : penggelapan dalam jabatan “ terjadi perbarengan beberapa Tindak Pidana yang saling berhubungan sehingga dipandang sebagai perbuatan berlanjut, secara melawan hukum memiliki suatu barang yang sebagian atau seluruhnya milik orang lain, yang ada dalam kekuasaannya bukan
+Tuntutan KUHP     : Pasal 488 KUHP
+Tuntutan Hukuman  : 1 (satu) tahun dan 8 (delapan) bulan
+Putusan Pidana    : penggelapan dalam jabatan yang dilakukan secara berlanjut”
+Putusan Hukuman   : 1 (satu) tahun dan 4 (empat) bulan
+Tanggal Putusan   : 15 Juli 2026
+Hakim Ketua       : Ernawati Anwar, S.H., M.H.
+Hakim Anggota 1   : Irlina, S.H., M.H.
+Hakim Anggota 2   : Cokia Ana Pontia Oppusunggu, S.H., M.H.
+Panitera          : Didik Dwi Riyanto, SH., MH.
+Penuntut Umum     : Ida Bagus Made Adi Suputra, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

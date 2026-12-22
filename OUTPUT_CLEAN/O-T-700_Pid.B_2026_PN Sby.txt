@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-700_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 700/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Lutfi Ardiansafa Bin Samsul Huda (alm)
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : ” penggelapan dalam jabatan
+Tuntutan KUHP     : pasal 488 Jo. Pasal 21 ayat (1) huruf bUndang-Undang Nomor 1 Tahun 2023 Tentang KUHP
+Tuntutan Hukuman  : 3 (tiga) tahun
+Putusan Pidana    : membantu penggelapan dalam jabatan
+Putusan Hukuman   : 2 (dua) tahun
+Tanggal Putusan   : 24 Juni 2026
+Hakim Ketua       : Dra. Susanti Arsi Wibawani, S.H., M.H.
+Hakim Anggota 1   : Teguh Santoso, S.H.
+Hakim Anggota 2   : Ristanti Rahim, S.H., M.H.
+Panitera          : Iyut Pandu Risdianto, S.H.
+Penuntut Umum     : Wanto Hariyono, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

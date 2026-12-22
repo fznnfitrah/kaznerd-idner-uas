@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-816_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (12/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 816/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : MOCH. FAUSEN Bin MOCH. KOSIM (Alm)
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : Pencurian dengan pemberatan
+Tuntutan KUHP     : -
+Tuntutan Hukuman  : 2 (dua) tahun dan 6 (enam) bulan di kurangi selama terdakwa berada dalam
+Putusan Pidana    : “Pencurian dalam keadaan memberatkan“
+Putusan Hukuman   : 2 (dua) tahun
+Tanggal Putusan   : 6 Juli 2026
+Hakim Ketua       : Ni Putu Sri Indayani, S.H., M.H.
+Hakim Anggota 1   : Ferdinand Marcus Leander, S.H., M.H.
+Hakim Anggota 2   : Ratna Dianing Wulansari, S.H., M.H.
+Panitera          : Didik Dwi Riyanto, SH., MH.
+Penuntut Umum     : R Ocky Selo Handoko, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga; tuntutan_kuhp: amar Tuntutan nomor 1 tidak memuat Pasal KUHP

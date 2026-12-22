@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-639_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 639/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : MOHAMMAT SYIRIL PRATAMA BIN MISIADI
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : Pencurian dengan keadaan memberatkan
+Tuntutan KUHP     : Pasal 477 ayat (1) huruf g undang-undang RI Nomor 1 tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 2 (dua) tahun
+Putusan Pidana    : Pencurian dalam keadaan memberatkan
+Putusan Hukuman   : 1 (satu) tahun dan 4 (empat) bulan
+Tanggal Putusan   : 13 Mei 2026
+Hakim Ketua       : MUHAMMAD ZULQARNAIN, SH.MH.
+Hakim Anggota 1   : Dr. NURNANINGSIH AMRIANI, SH.MH.
+Hakim Anggota 2   : RIDA NUR KARIMA, SH.MHum.
+Panitera          : ANDI SETYAWAN, SH.
+Penuntut Umum     : DUTA MELLIA, SH.MH.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-863_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 863/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : RISAL FAUZI Bin DARMADJI
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : ” keadaan memberatkan
+Tuntutan KUHP     : Pasal 477 ayat (1) huruf e, f, dan g KUHP
+Tuntutan Hukuman  : 2 (Dua) Tahun dan 6 (enam) bulan
+Putusan Pidana    : pencurian dalam keadaan memberatkan
+Putusan Hukuman   : 2 (dua) tahun
+Tanggal Putusan   : 15 Juli 2026
+Hakim Ketua       : S.H., M.H.
+Hakim Anggota 1   : Hj. Satyawati Yun Irianti, S.H., M.Hum.
+Hakim Anggota 2   : Ristanti Rahim, S.H., M.H.
+Panitera          : Alarico De Jesus, S.H.
+Penuntut Umum     : Yustus One Simus Parlindungan, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

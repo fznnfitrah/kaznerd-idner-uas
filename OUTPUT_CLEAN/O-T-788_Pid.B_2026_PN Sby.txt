@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-788_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 788/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : JOHAN SETIAWAN BIN DWIYANTO JOKO SUWEDI
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : ”Pencurian”
+Tuntutan KUHP     : Pasal 476 KUHP
+Tuntutan Hukuman  : 1 (satu) tahun dan 3 (tiga) bulan
+Putusan Pidana    : Pencurian
+Putusan Hukuman   : 10 (sepuluh) bulan
+Tanggal Putusan   : 13 Juli 2026
+Hakim Ketua       : Ira Wati, S.H., MKn
+Hakim Anggota 1   : Antyo Harry Susetyo, S.H.
+Hakim Anggota 2   : Nyoman Ayu Wulandari, SH.M.H.
+Panitera          : Erna Puji Lestari, S.H., M.H.
+Penuntut Umum     : Hasanuddin Tandilolo, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

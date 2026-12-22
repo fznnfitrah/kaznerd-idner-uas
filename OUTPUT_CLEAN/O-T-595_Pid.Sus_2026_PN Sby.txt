@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-595_Pid.Sus_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 595/Pid.Sus/2026/PN Sby
+Nama Terdakwa 1   : Andri Irawan Bin Suto (alm)
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : tanpa hak menguasai, membawa, menyimpan, menyembunyikan senjata penikam
+Tuntutan KUHP     : Pasal 307 Ayat (1) Undang-undang RI No.1 Tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 9 (Sembilan) bulan
+Putusan Pidana    : tanpa hak menguasai, membawa, memiliki, menyembunyikan senjata penikam
+Putusan Hukuman   : 7 (tujuh) bulan
+Tanggal Putusan   : 8 Juni 2026
+Hakim Ketua       : Ratna Dianing Wulansari, S.H., M.H.
+Hakim Anggota 1   : Ferdinand Marcus Leander, S.H., M.H.
+Hakim Anggota 2   : I Made Yuliada, S.H., M.H.
+Panitera          : Susanawati, S.H., M.H.
+Penuntut Umum     : Siska Christina, S.H., M.H
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

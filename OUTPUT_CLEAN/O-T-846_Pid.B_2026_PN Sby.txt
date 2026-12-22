@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-846_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 846/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : MARCOS YULIUS NANLOHY BIN YOHANES JONY (ALM)
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : PENCURIAN
+Tuntutan KUHP     : Pasal 476 KUHPidana
+Tuntutan Hukuman  : 9 (Sembilan) Bulan
+Putusan Pidana    : pencurian
+Putusan Hukuman   : 7 (tujuh) bulan
+Tanggal Putusan   : 15 Juli 2026
+Hakim Ketua       : Muhammad Sukamto, S.H., M.H.
+Hakim Anggota 1   : Betsji Siske Manoe, S.H., M.H. , Dra.
+Hakim Anggota 2   : Susanti Arsi Wibawani, S.H., M.H.
+Panitera          : Nurul Evarani, S.H., M.H
+Penuntut Umum     : Galih Riana Putra Intaran, S.H
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

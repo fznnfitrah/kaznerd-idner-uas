@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-715_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (12/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 715/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : SEFIAN ADI SAPUTRO als FIAN bin BARON ERWANTO
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : Pencurian dalam keadaan memberatkan
+Tuntutan KUHP     : -
+Tuntutan Hukuman  : 3 (tiga) tahun dan 6 (enam) bulan
+Putusan Pidana    : pencurian dengan pemberatan
+Putusan Hukuman   : 3 (tiga) tahun
+Tanggal Putusan   : 25 Juni 2026
+Hakim Ketua       : Wiyanto, S.H., M.H.
+Hakim Anggota 1   : Erly Soelistyarini, S.H., M.Hum.
+Hakim Anggota 2   : Meilia Christina Mulyaningrum, S.H
+Panitera          : Lukman Hakim, S.H., M.H.
+Penuntut Umum     : Dzulkifly Nento, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga; tuntutan_kuhp: amar Tuntutan nomor 1 tidak memuat Pasal KUHP

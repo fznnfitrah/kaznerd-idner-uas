@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-695_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (14/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 695/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : KURNIAWAN BIN PARTONO (ALM)
+Nama Terdakwa 2   : SEFRIL ILHAMZAH BIN LUKITO SETIADI
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : Pencurian dengan keadaan memberatkan
+Tuntutan KUHP     : Pasal 479 ayat (2) huruf d Undang-Undang RI Nomor : 1 tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 2 (dua) tahun
+Putusan Pidana    : pencurian dalam keadaan memberatkan
+Putusan Hukuman   : 1 (satu) tahun dan 6 (enam) bulan sedangkan Terdakwa II selama 1 (satu) tahun dan 3 (tiga) bulan
+Tanggal Putusan   : 23 Juni 2026
+Hakim Ketua       : Betsji Siske Manoe, S.H., M.H.
+Hakim Anggota 1   : Dra. Susanti Arsi Wibawani, S.H., M.H.
+Hakim Anggota 2   : Ristanti Rahim, S.H., M.H.
+Panitera          : Rizky Wirianto, S.H., M.H.
+Penuntut Umum     : Duta Mellia, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

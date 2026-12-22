@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-674_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 674/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Rizqi Qomaruddin bin Arofek
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : ” Pencurian dengan Pemberatan ”
+Tuntutan KUHP     : Pasal 477 ayat (1) huruf e KUHP
+Tuntutan Hukuman  : 1 (satu) Tahun
+Putusan Pidana    : pencurian dalam keadaan memberatkan
+Putusan Hukuman   : 8 (delapan) bulan
+Tanggal Putusan   : 20 Mei 2026
+Hakim Ketua       : Hj. Satyawati Yun Irianti, S.H., M.Hum.
+Hakim Anggota 1   : Safruddin, S.H., M.H.
+Hakim Anggota 2   : Muhammad Sukamto, S.H., M.H.
+Panitera          : Suparman, S.H., M.H.
+Penuntut Umum     : Hasanudin Tandilolo, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

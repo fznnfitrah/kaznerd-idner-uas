@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-848_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 848/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : DEBBY NATALIA KILAH Bin CHOTJE CH KILAH (Alm)
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : dengan sengaja dan melawan hukum, merusak, menghancurkan, membuat tak dapat dipakai atau menghilangkan barang yang Gedung atau seluruhnya milik orang lain
+Tuntutan KUHP     : Pasal 521 Undang-Undang No 1 Tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 1 (Satu) Tahun dan 6 (Enam) Bulan
+Putusan Pidana    : Pengrusakan terhadap barang
+Putusan Hukuman   : 10 (sepuluh) bulan
+Tanggal Putusan   : 29 Juli 2026
+Hakim Ketua       : MUHAMMAD ZULQARNAIN, SH.MH.
+Hakim Anggota 1   : ABU ACHMAD SIDQI AMSYA, SH.
+Hakim Anggota 2   : Dr. NURNANINGSIH AMRIANI, SH.MH.
+Panitera          : MOHAMAD SAERAN, SH.MH.
+Penuntut Umum     : GALIH RIANA PUTRA INTARAN, SH
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-590_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (12/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 590/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Terdakwa I
+Nama Terdakwa 2   : Moch. Suprapto Alias Nanang Bin (alm) Redjono
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : Pencurian dalam keadaan memberatkan
+Tuntutan KUHP     : Pasal 477 ayat (1) huruf g Undang-undang Republik Indonesia Nomor 1 Tahun 2023 tentang KUHP
+Tuntutan Hukuman  : -
+Putusan Pidana    : tindak pidana, ” Pencurian Dalam Keadaan Memberatkan ”
+Putusan Hukuman   : 2 (dua) tahun dan 4 (empat) bulan
+Tanggal Putusan   : 26 Mei 2026
+Hakim Ketua       : Alex Adam Faisal, S.H., M.H.
+Hakim Anggota 1   : Meilia Christina Mulyaningrum, S.H.
+Hakim Anggota 2   : Erly Soelistyarini, S.H., M.Hum.
+Panitera          : Romauli Ritonga, S.H., M.H.
+Penuntut Umum     : -
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga; tuntutan_hukuman: amar Tuntutan nomor 2 tidak memuat durasi sesudah 'selama'; penuntut_umum: nama sebelum 'Penuntut Umum' tidak ditemukan di penutup

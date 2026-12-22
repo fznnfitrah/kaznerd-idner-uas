@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-605_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (14/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 605/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : MARCO IVAN SURONO anak dari AGUS SURONO
+Nama Terdakwa 2   : ACHMAD ABDUL KHOLIL Bin MADJURI
+Nama Terdakwa 3   : MOCH ARMAND ALDIANSYAH Alias PENCIT Bin ARY SULISTYO
+Tuntutan Pidana   : Pencurian dengan Pemberatan
+Tuntutan KUHP     : pasal 477 ayat (1) huruf (f) dan huruf (g) UU No 1 Tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 2 (Dua) Tahun dan 6 (Enam) Bulan
+Putusan Pidana    : Pencurian dalam keadaan memberatkan
+Putusan Hukuman   : 2 (Dua) Tahun dan 6 (Enam) Bulan
+Tanggal Putusan   : -
+Hakim Ketua       : Aloysius Priharnoto Bayuaji, S.H., M.H.
+Hakim Anggota 1   : Sih Yuliarti, S.H.
+Hakim Anggota 2   : Shaktiana, S.H., M.H.
+Panitera          : Lina Nurwidiyati, S.H., M.H.
+Penuntut Umum     : Galih Riana Putra Intaran, S.H
+------------------------------------------------------------
+Catatan Kosong:
+tanggal_putusan: tanggal 'pada hari ..., tanggal ...' tidak ditemukan di penutup

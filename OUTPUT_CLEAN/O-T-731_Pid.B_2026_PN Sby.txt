@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-731_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (12/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 731/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Nuriadi Bin (alm)suparman
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : pencurian dengan pemberatan
+Tuntutan KUHP     : -
+Tuntutan Hukuman  : 1 (satu) Tahun dan 6 (enam) bulan
+Putusan Pidana    : pencurian dengan pemberatan
+Putusan Hukuman   : 1 (satu) Tahun dan 2 (dua) bulan
+Tanggal Putusan   : 15 Juni 2026
+Hakim Ketua       : Ega Shaktiana, S.H., M.H.
+Hakim Anggota 1   : Aloysius Priharnoto Bayuaji, S.H., M.H.
+Hakim Anggota 2   : Sih Yuliarti, S.H.
+Panitera          : Lina Nurwidiyati, S.H., M.H.
+Penuntut Umum     : Rico Luis Antonio Sinaga, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga; tuntutan_kuhp: amar Tuntutan nomor 1 tidak memuat Pasal KUHP

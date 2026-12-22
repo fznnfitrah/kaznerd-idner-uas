@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-384_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 384/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : AHMAD AFRILIAN TWO NAILIL MAROM BIN AHMAD MUNIR RABITH
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : ”Menggunakan kesempatan main judi yang diadakan tanpa izin”
+Tuntutan KUHP     : Pasal 427 UU No. 1 Tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 1 (satu) Tahun dan 6 (enam) bulan
+Putusan Pidana    : perjudian
+Putusan Hukuman   : 1 (satu) tahun 2 (dua) bulan
+Tanggal Putusan   : 22 Juni 2026
+Hakim Ketua       : Muhamad Salam Giribasuki, S.H.
+Hakim Anggota 1   : Ida Ayu Widyarini, S.H., M.Hum.
+Hakim Anggota 2   : Nugrahini Meinastiti, S.H.
+Panitera          : Yusril Nasrullah, S.H.
+Penuntut Umum     : Angelo Emanuel Flavio Seac, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

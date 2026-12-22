@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-696_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (12/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 696/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : YAHYA ACHMAD Bin MUHAMMAD
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : “ yang mengambil suatu barang yang sebagian atau seluruhnya milik orang lain, dengan maksud untuk dimiliki secara melawan hukum, pada malam dalam sebuah rumah atau dalam pekarangan tertutup yang ada rumahnya, uang dilakukan oleh orang yang adanya di situ tidak diketahui atau tidak ”, dikehendaki oleh yang berhak, secara bersama-sama dan bersekutu
+Tuntutan KUHP     : -
+Tuntutan Hukuman  : 2 (dua) tahun dan 6 (enam) bulan
+Putusan Pidana    : pencurian dalam keadaan memberatkan
+Putusan Hukuman   : 2 (dua) tahun dan 6 (enam) bulan
+Tanggal Putusan   : 3 Juni 2026
+Hakim Ketua       : Muhammad Yusuf Karim, S.H., M.Hum.
+Hakim Anggota 1   : S. Pujiono, S.H., M.Hum.
+Hakim Anggota 2   : Sagung Bunga Mayasaputri Antara, S.H.
+Panitera          : Sunarah, S.H.
+Penuntut Umum     : Riny NT, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga; tuntutan_kuhp: amar Tuntutan nomor 1 tidak memuat Pasal KUHP

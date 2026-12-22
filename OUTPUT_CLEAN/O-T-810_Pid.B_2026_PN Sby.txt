@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-810_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (12/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 810/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : LAKSAMANA SIGIT PANGESTU BIN SIGIT MARSETYA
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : yang secara melawan hukum merusak, menghancurkan, membuat tidak dapat dipakai, atau menghilangkan barang yang gedung atau seluruhnya milik orang lain
+Tuntutan KUHP     : -
+Tuntutan Hukuman  : 1 (satu) tahun dan 2 (dua) bulan
+Putusan Pidana    : merusak barang
+Putusan Hukuman   : 1 (satu) Tahun
+Tanggal Putusan   : 3 Juli 2026
+Hakim Ketua       : Agus Cakra Nugraha, S.H., M.H.
+Hakim Anggota 1   : Sarlota Marselina Suek, S.H.
+Hakim Anggota 2   : Gede Putra Astawa, S.H., M.H.
+Panitera          : Suparman, S.H., M.H.
+Penuntut Umum     : Suparlan,S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga; tuntutan_kuhp: amar Tuntutan nomor 1 tidak memuat Pasal KUHP

@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-860_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 860/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Muhamad Ilham Bin (alm) Muhamad Ali
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : ” mengambil suatu barang yang sebagian atau seluruhnya milik orang lain, dengan maksud untuk dimiliki secara melawan hukum, pada Malam dalam suatu rumah atau dalam pekarangan tertutup yang ada rumahnya, yang dilakukan oleh orang yang adanya di situ tidak diketahui atau tidak dikehendali oleh yang berhak, merupakan suami Korban Tindak Pidana yang terpisah meja dan tempat tidur atau terpisah Harta Kekayaan, atau merupakan keluarga sedarah atau semenda baik dalam garis lurus maupun dalam garis menyamping sampai derajat kedua”
+Tuntutan KUHP     : Pasal 477 ayat (1) huruf e Jo. Pasal 481 ayat (2) UU Nomor 1 Tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 1 (satu) Tahun dan 3 (tiga) bulan
+Putusan Pidana    : ” mengambil suatu barang yang sebagian atau seluruhnya milik orang lain, dengan maksud untuk dimiliki secara melawan hukum, pada Malam dalam suatu rumah atau dalam pekarangan tertutup yang ada rumahnya, yang dilakukan oleh orang yang adanya di situ tidak diketahui atau tidak dikehendali oleh yang berhak, merupakan suami Korban Tindak Pidana yang terpisah meja dan tempat tidur”
+Putusan Hukuman   : 1 (satu) Tahun
+Tanggal Putusan   : 15 Juli 2026
+Hakim Ketua       : Ernawati Anwar, S.H., M.H.
+Hakim Anggota 1   : Irlina, S.H., M.H. , Dr.
+Hakim Anggota 2   : Nur Kholis, S.H., M.H.
+Panitera          : Dyah Rosdianti, S.H., M.H.
+Penuntut Umum     : Angelo Emanuel Flavio Seac, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

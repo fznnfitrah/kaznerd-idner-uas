@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-680_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 680/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Abdul Muis Bin Saripan
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : mengambil suatu barang yang sebagian atau seluruhnya milik orang lain, dengan maksud untuk dimiliki secara melawan hukum, dengan cara merusak, membongkar, memotong, memecah, memanjat, memakai Anak Kunci Palsu, menggunakan perintah palsu, atau memakai pakaian jabatan palsu, untuk Masuk ke tempat melakukan Tindak Pidana atau sampai pada Barang yang diambil secara bersama-sama dan bersekutu
+Tuntutan KUHP     : Pasal 477 ayat (1) huruf f dan g Undang-undang Nomor 1 Tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 3 (tiga) tahun
+Putusan Pidana    : PENCURIAN DALAM KEADAAN MEMBERATKAN
+Putusan Hukuman   : 2 (dua) tahun dan 6 (enam) bulan
+Tanggal Putusan   : 22 Juni 2026
+Hakim Ketua       : Ardiani, S.H.
+Hakim Anggota 1   : Antyo Harri Susetyo, S.H.
+Hakim Anggota 2   : Ira Wati, S.H., M.Kn
+Panitera          : Erna Puji Lestari, S.H.
+Penuntut Umum     : I Gede Khrisna Wahyu Wijaya, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

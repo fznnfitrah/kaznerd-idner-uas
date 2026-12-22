@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-546_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 546/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Rizki Hariyono Bin Rahmadi Soeyono (alm)
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : yang tanpa izin menawarkan atau memberi kesempatan untuk main judi dan menjadikan sebagai mata pencaharian atau turut serta dalam penrsahaan perjudian
+Tuntutan KUHP     : Pasal 426 huruf a UU RI Nomor : 1 Tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 4 (empat) tahun
+Putusan Pidana    : ” diadakan tanpa izin
+Putusan Hukuman   : 2 (dua) tahun
+Tanggal Putusan   : 19 Mei 2026
+Hakim Ketua       : Sih Yuliarti, S.H.
+Hakim Anggota 1   : Aloysius Priharnoto Bayuaji, S.H., M.H.
+Hakim Anggota 2   : Ega Shaktiana, S.H., M.H.
+Panitera          : Akhiruli Tri Dososasi, S.H.
+Penuntut Umum     : Suparlan Hadiyanto, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

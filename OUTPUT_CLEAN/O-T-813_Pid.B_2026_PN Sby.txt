@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-813_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 813/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : GUNAWAN WIBISONO BIN SLAMET KASIONO
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : ” Pencurian dalam Keadaan Memberatkan ”
+Tuntutan KUHP     : Pasal 477 ayat (1) huruf e dan f KUHP
+Tuntutan Hukuman  : (satu) Tahun dan 6 (enam) bulan 1
+Putusan Pidana    : pencurian dalam keadaan memberatkan
+Putusan Hukuman   : 1 (satu) tahun
+Tanggal Putusan   : 10 Juni 2026
+Hakim Ketua       : Rudito Surotomo, S.H., M.H.
+Hakim Anggota 1   : Muhamad Salam Giribasuki, S.H.
+Hakim Anggota 2   : Ida Ayu Widyarini, S.H., M.Hum.
+Panitera          : Yusril Nasrullah, S.H.
+Penuntut Umum     : Hasanudin Tandilolo, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

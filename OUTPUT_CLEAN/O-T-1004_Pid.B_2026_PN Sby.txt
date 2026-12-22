@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-1004_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 1004/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : MOH. RIFQI IKHWANI alias GEMPO BIN HARYONO
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : “ turut serta yang secara melawan hukum memiliki suatu barang yang sebagian atau seluruhnya milik orang lain, yang ada dalam kekuasaanya bukan
+Tuntutan KUHP     : Pasal 486 UU RI No. 1 Tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 1 (satu) tahun dan 9 (sembilan) bulan
+Putusan Pidana    : P enggelapan
+Putusan Hukuman   : 1 (satu) tahun 6 (enam) bulan
+Tanggal Putusan   : 5 Agustus 2026
+Hakim Ketua       : Safruddin, S.H., M.H.
+Hakim Anggota 1   : Rina Indrajanti, S.H., M.H.
+Hakim Anggota 2   : Purnomo Hadiyarto, S.H.
+Panitera          : Dhany Eko Prasetyo, S.E., S.H., M.M., M.Hum.
+Penuntut Umum     : Suparlan Hadiyanto, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-482_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 482/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Ahmad Maulana Paulo Maldini Bin Solichin
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : yang mengambil suatu barang yang sebagian atau seluruhnya milik orang lain, dengan maksud untuk dimiliki secara melawan hukum, yang melakukan pencurian secara bersama-sama dan bersekutu
+Tuntutan KUHP     : Pasal 477 ayat (1) huruf (g) KUHP
+Tuntutan Hukuman  : 2 (Dua) Tahun dan 2 (Dua) Bulan
+Putusan Pidana    : “Pencurian secara bersama-sama dan bersekutu” sesuai
+Putusan Hukuman   : 1 (satu) tahun dan 6 (enam) bulan
+Tanggal Putusan   : 25 Mei 2026
+Hakim Ketua       : Muhammad Sukamto, S.H., M.H.
+Hakim Anggota 1   : Purnomo Hadiyarto, S.H.
+Hakim Anggota 2   : Safruddin, S.H., M.H.
+Panitera          : Dhany Eko Prasetyo, SE., SH., MM., M.Hum.
+Penuntut Umum     : Mukhammad Tismandico Ilham Zulfikar, S.H
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

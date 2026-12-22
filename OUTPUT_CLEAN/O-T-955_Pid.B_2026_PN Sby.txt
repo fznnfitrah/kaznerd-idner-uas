@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-955_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (14/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 955/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Haniel Putro Lukito
+Nama Terdakwa 2   : Dewi Rahayuningrum Alias Dewi Binti Subagyo
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : “ turut serta yang secara melawan hukum memiliki suatu barang yang sebagian atau seluruhnya milik orang lain, yang ada dalam kekuasaanya bukan
+Tuntutan KUHP     : Pasal 486 UU RI No. 1 Tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 1 (satu) tahun dan 6 (enam) bulan
+Putusan Pidana    : “ Penggelapan
+Putusan Hukuman   : 1 (satu) tahun 2 (dua) bulan
+Tanggal Putusan   : 8 Juli 2026
+Hakim Ketua       : Ni Putu Sri Indayani, S.H., M.H.
+Hakim Anggota 1   : I Made Yuliada, S.H., M.H.
+Hakim Anggota 2   : Ratna Dianing Wulansari, S.H., M.H.
+Panitera          : Achmad Sofwan Mustafiddin, S.H., M.H.
+Penuntut Umum     : Suparlan Hadiyanto, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

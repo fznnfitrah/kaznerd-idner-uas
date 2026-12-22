@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-747_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (12/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 747/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : TOUFANI CANDRA LESMANA Bin BAMBANG SUGIARTO
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : “ setiap orang yang melakukan mengambil sesuatu barang yang sama sekali atau sebagian milik orang lain dengan maksud akan memiliki barang itu dengan melawan hak, dengan cara merusak, membongkar, memotong, memecah, memanjat, memakai anak kunci palsu, menggunakan perintah palsu, atau memakai pakaian jabatan palsu, untuk masuk ketempat melakukan tindak pidana atau sampai ”, pada barang yang diambil, secara bersama-sama dan bersekutu
+Tuntutan KUHP     : -
+Tuntutan Hukuman  : 2 (dua) Tahun dan 2 (dua) Bulan
+Putusan Pidana    : pencurian dalam keadaan memberatkan
+Putusan Hukuman   : 1 (satu) tahun dan 6 (enam) bulan
+Tanggal Putusan   : 10 Juni 2026
+Hakim Ketua       : Purnomo Hadiyarto, S.H.
+Hakim Anggota 1   : Hj. Satyawati Yun Irianti, S.H., M.Hum.
+Hakim Anggota 2   : Muhammad Sukamto, S.H., M.H.
+Panitera          : Endang Kusrini, S.H.
+Penuntut Umum     : Mosleh Rahman, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga; tuntutan_kuhp: amar Tuntutan nomor 1 tidak memuat Pasal KUHP

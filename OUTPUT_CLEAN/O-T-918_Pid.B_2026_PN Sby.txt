@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-918_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : lengkap (15/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 918/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Nirwan Prasetia
+Nama Terdakwa 2   : Ahmad Miftah
+Nama Terdakwa 3   : Wahyudi
+Tuntutan Pidana   : ” “ Pencurian dalam keadaan memberatkan ”
+Tuntutan KUHP     : Pasal 477 ayat (1) huruf e, f, dan g KUHP
+Tuntutan Hukuman  : 1 (satu) Tahun 6 (enam) bulan
+Putusan Pidana    : pencurian dalam keadaan memberatkan
+Putusan Hukuman   : 10 (sepuluh) bulan
+Tanggal Putusan   : 5 Agustus 2026
+Hakim Ketua       : Safruddin, S.H., M.H.
+Hakim Anggota 1   : Purnomo Hadiyarto, S.H.
+Hakim Anggota 2   : Ristanti Rahim, S.H., M.H.
+Panitera          : Dhany Eko Prasetyo, S.E., S.H., M.M., M.Hum.
+Penuntut Umum     : Yustus One Simus Parlindungan, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+semua entitas yang berlaku terisi

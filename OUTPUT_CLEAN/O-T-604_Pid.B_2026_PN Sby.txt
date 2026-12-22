@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-604_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 604/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Agus Pratama Bin Syami Yuliono
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : yang melakukan penganiayaan
+Tuntutan KUHP     : Pasal 466 ayat (1) UU RI No. 1 tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 1 (satu) tahun dan 6 (enam) bulan
+Putusan Pidana    : Penganiayaan
+Putusan Hukuman   : 1 (satu) tahun dan 6 (enam) bulan
+Tanggal Putusan   : 21 Mei 2026
+Hakim Ketua       : Meilia Christina Mulyaningrum, S.H.
+Hakim Anggota 1   : Alex Adam Faisal, S.H, M.H.
+Hakim Anggota 2   : Wiyanto, S.H., M.H.
+Panitera          : Ifan Salafi, S.H.
+Penuntut Umum     : Damang Anubowo SE, S.H. MH
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

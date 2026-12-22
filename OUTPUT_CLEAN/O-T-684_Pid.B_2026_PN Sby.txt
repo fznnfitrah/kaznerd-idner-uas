@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-684_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (14/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 684/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : AGUS ARIANTO BIN NUR HADI
+Nama Terdakwa 2   : MOCH. ASRORI BIN BASORI
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : ”mengambil suatu barang yang sebagian atau seluruhnya milik orang lain, dengan maksud untuk dimiliki secara melawan hukum, yang dilakukan secara bersama-sama dan bersekutu”
+Tuntutan KUHP     : Pasal 477 ayat (1) huruf g UU Nomor 1 Tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 2 (dua) Tahun
+Putusan Pidana    : pencurian yang dilakukan secara bersama-sama dan bersekutu
+Putusan Hukuman   : 1 (satu) tahun 6 (enam) bulan
+Tanggal Putusan   : 24 Juni 2026
+Hakim Ketua       : Muhamad Salam Giribasuki, S.H.
+Hakim Anggota 1   : Ida Ayu Widyarini, S.H., M.Hum.
+Hakim Anggota 2   : Nugrahini Meinastiti, S.H.
+Panitera          : Rudito Surotomo, S.H.. M.H.
+Penuntut Umum     : Angelo Emanuel Flavio Seac, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

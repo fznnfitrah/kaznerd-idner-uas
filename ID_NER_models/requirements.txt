@@ -1,0 +1,15 @@
+# Python 3.11 recommended (conda env: idner)
+# CPU-only torch:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch
+transformers==4.44.2
+datasets==2.21.0
+evaluate==0.4.3
+seqeval==1.2.2
+scikit-learn
+sklearn-crfsuite
+nltk
+numpy
+tqdm
+accelerate>=0.21
+joblib

@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-820_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (12/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 820/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : SUTEDY LAKSONO BIN SUTRISNO
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : yang tanpa mendapat izin menjadikan turut serta pada permainan judi sebagai mata pencaharian
+Tuntutan KUHP     : -
+Tuntutan Hukuman  : 1 (satu) Tahun dan 6 (enam) bulan
+Putusan Pidana    : menggunakan kesempatan main judi tanpa izin
+Putusan Hukuman   : 10 (sepuluh) bulan
+Tanggal Putusan   : 15 Juli 2026
+Hakim Ketua       : Hj. Satyawati Yun Irianti, S.H., M.Hum.
+Hakim Anggota 1   : Rina Indrajanti, S.H, M.H.
+Hakim Anggota 2   : Ristanti Rahim, S.H., M.H.
+Panitera          : Endang Kusrini, S.H.
+Penuntut Umum     : Rico Luis Antonio Sinaga, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga; tuntutan_kuhp: amar Tuntutan nomor 1 tidak memuat Pasal KUHP

@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-738_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : lengkap (15/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 738/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : ARDO KEBA SAPU NGARA
+Nama Terdakwa 2   : SAMUEL UMBU TAKU DAMA DJIBI
+Nama Terdakwa 3   : EKA PRIADI KONDA MARAK
+Tuntutan Pidana   : ” Pengeroyokan ”
+Tuntutan KUHP     : Pasal 262 ayat (2) KUHP
+Tuntutan Hukuman  : 1 (satu) tahun dan 6 (enam) bulan
+Putusan Pidana    : Dengan terang-terangan dan dengan tenaga bersama melakukan kekerasan terhadap orang yang mengakibatkan luka
+Putusan Hukuman   : 1 (satu) tahun
+Tanggal Putusan   : 18 Juni 2026
+Hakim Ketua       : Aloysius Priharnoto Bayuaji, S.H., M.H.
+Hakim Anggota 1   : Silfi Yanti Zulfia, S.H., M.H.
+Hakim Anggota 2   : Sih Yuliarti, S.H.
+Panitera          : Iyut Pandu Risdianto, S.H.
+Penuntut Umum     : Parlindungan Tua Manullang, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+semua entitas yang berlaku terisi

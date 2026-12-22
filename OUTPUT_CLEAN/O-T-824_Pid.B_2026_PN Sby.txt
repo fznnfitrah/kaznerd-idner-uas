@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-824_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 824/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : BERNARD SPIRANGGA WILLIAM T Anak Dari
+Nama Terdakwa 2   : AGUS FREDIONO Bin MUJIONO
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : "turut serta melakukan tindak pidana, secara melawan hukum, memiliki suatu barang yang sebagian atau seluruhnya milik orang lain, yang dalam penguasaannya
+Tuntutan KUHP     : -
+Tuntutan Hukuman  : 1 (satu) Tahun dan 6 (enam) Bulan
+Putusan Pidana    : Turut Serta melakukan Tindak Pidana Penggelapan
+Putusan Hukuman   : 1 (satu) tahun
+Tanggal Putusan   : 22 Juni 2026
+Hakim Ketua       : Agus Cakra Nugraha, S.H., M.H.
+Hakim Anggota 1   : Sarlota Marselina Suek, S.H.
+Hakim Anggota 2   : Gede Putra Astawa, S.H., M.H.
+Panitera          : Kristanto Haroan William Budi, S.H..
+Penuntut Umum     : Muhammad Arya Samudra,S.H.,LL.M.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga; tuntutan_kuhp: amar Tuntutan nomor 1 tidak memuat Pasal KUHP

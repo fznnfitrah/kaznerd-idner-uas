@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-690_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (12/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 690/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : ENDANG HARIYATI BINTI HARYONO (alm)
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : penggelapan dalam jabatan
+Tuntutan KUHP     : -
+Tuntutan Hukuman  : 3 (tiga) tahun
+Putusan Pidana    : P enggelapan dalam jabatan
+Putusan Hukuman   : 1 (satu) tahun 10 (sepuluh) bulan
+Tanggal Putusan   : 10 Juni 2026
+Hakim Ketua       : Safruddin, S.H., M.H.
+Hakim Anggota 1   : Hj. Satyawati Yun Irianti, S.H., M.Hum.
+Hakim Anggota 2   : Muhammad Sukamto, S.H., M.H.
+Panitera          : Diah Eka Purnamasari, S.H., M.H.
+Penuntut Umum     : Siska Christina, S.H., M.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga; tuntutan_kuhp: amar Tuntutan nomor 1 tidak memuat Pasal KUHP

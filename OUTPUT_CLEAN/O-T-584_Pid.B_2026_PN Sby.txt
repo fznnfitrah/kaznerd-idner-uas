@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-584_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (14/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 584/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : FERI WINARNO Bin DWI ANDRIYONO
+Nama Terdakwa 2   : M. ARDI IRAWAN Bin SYAIFUL MUJIB (alm)
+Nama Terdakwa 3   : BILI CATANA NUR AEN Bin ACENG NURHAYAT
+Tuntutan Pidana   : pencurian”
+Tuntutan KUHP     : -
+Tuntutan Hukuman  : 2 (dua) tahun
+Putusan Pidana    : Pencurian Dalam Keadaan meyakinkan bersalah emberatkan
+Putusan Hukuman   : 1 (satu) tahun dan 6 (enam) bulan
+Tanggal Putusan   : 11 Mei 2026
+Hakim Ketua       : Purnomo Hadiyarto, S.H.
+Hakim Anggota 1   : Safruddin, S.H., M.H.
+Hakim Anggota 2   : Muhammad Sukamto, S.H., M.H.
+Panitera          : Suparman, S.H., M.H.
+Penuntut Umum     : Anggraini, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+tuntutan_kuhp: amar Tuntutan nomor 1 tidak memuat Pasal KUHP

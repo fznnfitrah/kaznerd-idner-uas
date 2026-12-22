@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-596_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (14/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 596/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : MOCH. RIZAL FEBRIANTO BIN SUYANTO
+Nama Terdakwa 2   : KURNIAWAN BAGUS SUJIWA BIN SARUJI
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : ” Pencurian dengan Pemberatan ”
+Tuntutan KUHP     : Pasal 477 ayat (1) huruf g KUHP
+Tuntutan Hukuman  : 2 (dua) tahun dan 6 (enam) bulan
+Putusan Pidana    : pencurian dalam keadaan memberatkan yang dilakukan lebih dari sekali
+Putusan Hukuman   : 1 (satu) tahun dan 10 (sepuluh) bulan
+Tanggal Putusan   : 24 Juni 2026
+Hakim Ketua       : NUGRAHINI MEINASTITI, S.H.
+Hakim Anggota 1   : IDA AYU WIDYARINI, S.H., M.Hum.
+Hakim Anggota 2   : RUDITO SUROTOMO, S.H., M.H.
+Panitera          : IDA YUSTIANINGSIH, S.E., S.H.
+Penuntut Umum     : DZULKIFLY NENTO, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

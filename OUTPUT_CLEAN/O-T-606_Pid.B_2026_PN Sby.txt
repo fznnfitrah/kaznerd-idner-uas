@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-606_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 606/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Muhammad Asyroful Anam Bin H. Muzammil Uraidi
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : yang mengambil suatu barang yang sebagian atau seluruhnya milik orang lain, dengan maksud untuk dimiliki secara melawan hukum pada malam dalam suatu rumah atau dalam pekarangan tertutup yang ada rumahnya, yang dilakukan oleh orang yang adanya di situ tidak diketahui atau tidak dikehendali oleh yang berhak dengan cara merusak, membongkar, memotong, memecah, memanjat, memakai anak kunci palsu, menggunakan perintah palsu, atau memakai pakaian jabatan palsu, untuk masuk ke tempat melakukan tindak pidana atau sampai pada barang yang diambil
+Tuntutan KUHP     : Pasal 477 ayat (1) huruf e dan huruf f UU RI No. 1 Tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 2 (dua) tahun
+Putusan Pidana    : melakukan pencurian dengan pemberatan
+Putusan Hukuman   : 1 (satu) tahun dan 6 (enam) bulan
+Tanggal Putusan   : 18 Mei 2026
+Hakim Ketua       : Ristanti Rahim, S.H., M.H.
+Hakim Anggota 1   : Betsji Siske Manoe, S.H., M.H.
+Hakim Anggota 2   : Teguh Santoso, S.H.
+Panitera          : Akhiruli Tri Dososasi, S.H.
+Penuntut Umum     : Suparlan Hadiyanto, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

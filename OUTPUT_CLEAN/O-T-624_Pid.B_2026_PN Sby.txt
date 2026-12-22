@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-624_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 624/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : MANSUR Bin Alm MASKUR
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : Yang mengambil suatu barang yang sebagian atau seluruhnya milik orang lain, dengan maksud untuk dimiliki secara melawan hukum, dengan cara merusak, membongkar, memecah, memanjat, memakai anak kunci palsu, menggunakan perintah palsu, untuk masuk ke tempat melakukan tindak pidana atau sampai pada barang yang diambil, dilakukan secara bersama-sama dan bersekutu
+Tuntutan KUHP     : Pasal 477 ayat (1) huruf (f) dan (g) KUHP
+Tuntutan Hukuman  : 2 (Dua) Tahun dan 6 (Enam) Bulan
+Putusan Pidana    : Pencurian Dalam Keadaan Memberatkan
+Putusan Hukuman   : 2 (dua) tahun
+Tanggal Putusan   : 3 Juni 2026
+Hakim Ketua       : Muhamad Salam Giribasuki, S.H.
+Hakim Anggota 1   : Rudito Surotomo, S.H., M.H.
+Hakim Anggota 2   : Nugrahini Meinastiti, S.H.
+Panitera          : Mohamad Saeran, S.H., M.H.
+Penuntut Umum     : Mukhammad Tismandico Ilham Zulfikar, S.H
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

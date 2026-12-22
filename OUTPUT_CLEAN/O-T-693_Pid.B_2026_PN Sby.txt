@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-693_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : lengkap (15/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 693/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Topan Ardianto Bin Suyanto
+Nama Terdakwa 2   : Rizal Afif Al Azizi Bin Dulhaki Alm
+Nama Terdakwa 3   : Muhammad Arifin Bin Heri Kuswanto
+Tuntutan Pidana   : Percobaan Pencurian dalam keadaan memberatkan
+Tuntutan KUHP     : Pasal 477 ayat (1) huruf g Undang-Undang RI Nomor 1 tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 2 (dua) tahun dan 6 (enam) bulan
+Putusan Pidana    : Percobaan Pencurian dalam keadaan memberatkan
+Putusan Hukuman   : 2 (dua) tahun
+Tanggal Putusan   : 18 Juni 2026
+Hakim Ketua       : Ega Shaktiana, S.H., M.H.
+Hakim Anggota 1   : Aloysius Priharnoto Bayuaji, S.H., M.H
+Hakim Anggota 2   : Silfi Yanti Zulfia, S.H., M.H.
+Panitera          : Adistya Fansriayu, S.H.
+Penuntut Umum     : Duta Mellia S.H., M.H.
+------------------------------------------------------------
+Catatan Kosong:
+semua entitas yang berlaku terisi

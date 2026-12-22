@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-2793_Pid.B_2025_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 2793/Pid.B/2025/PN Sby
+Nama Terdakwa 1   : Hermanto Oerip Anak Dari Giatno Oerip (alm)
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : Turut Serta melakukan Tindak Pidana, jika terjadi perbarengan beberapa Tindak Pidana yang saling berhubungan sehingga dipandang sebagai perbuatan berlanjut, yang dengan maksud menguntungkan diri sendiri atau orang lain secara melawan hukum dengan memakai nama palsu atau kedudukan palsu, menggunakan tipu muslihat atau rangkaian kata bohong, menggerakkan orang supaya menyerahkan suatu Barang, memberi utang, membuat pengakuan utang, atau menghapus piutang
+Tuntutan KUHP     : Pasal 492 Undang-Undang Nomor 1 Tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 3 (tiga) tahun 10 (sepuluh) bulan
+Putusan Pidana    : “ Turut Serta melakukan Tindak Pidana Penipuan yang dipandang sebagai perbuatan berlanjut
+Putusan Hukuman   : 3 (tiga) tahun dan 8 (delapan) bulan
+Tanggal Putusan   : 2 Juni 2026
+Hakim Ketua       : Dr. Nur Kholis, S.H., M.H.
+Hakim Anggota 1   : Ernawati Anwar, S.H., M.H.
+Hakim Anggota 2   : Cokia Ana Pontia Oppusunggu, S.H., M.H.
+Panitera          : Rini Susanti, S.E., S.H.
+Penuntut Umum     : Estik Dilla Rahmawati, S.H., M.H
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

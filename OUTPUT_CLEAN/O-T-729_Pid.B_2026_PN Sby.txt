@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-729_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (14/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 729/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Andre Iswahyudi als. Wahyu als. Andri Bin Imam Wahyudi
+Nama Terdakwa 2   : Arie Nur Putra Bin Kasnan
+Nama Terdakwa 3   : Angga Dwinata Bin Kasnan
+Tuntutan Pidana   : percobaan pencurian dengan keadaan memberatkan
+Tuntutan KUHP     : -
+Tuntutan Hukuman  : 2 (dua) tahun
+Putusan Pidana    : Percobaan Pencurian dalam keadaan memberatkan
+Putusan Hukuman   : 1 (satu) tahun dan 6 (enam) bulan
+Tanggal Putusan   : 2 Juli 2026
+Hakim Ketua       : Dra. Susanti Arsi Wibawani, S.H., M.H.
+Hakim Anggota 1   : Betsji Siske Manoe, S.H., M.H.
+Hakim Anggota 2   : Ristanti Rahim, S.H., M.H.
+Panitera          : Nurul Evarani, S.H., M.H
+Penuntut Umum     : Saaradinah Salsabila Putri Nuwianza, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+tuntutan_kuhp: amar Tuntutan nomor 1 tidak memuat Pasal KUHP

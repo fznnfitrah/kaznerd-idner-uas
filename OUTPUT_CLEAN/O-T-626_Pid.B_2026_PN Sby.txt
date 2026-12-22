@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-626_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 626/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : ABDUL HASIS BIN SAWAN
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : telah menggunakan kesempatan main judi yang diadakan tanpa izin
+Tuntutan KUHP     : Pasal 427 Undang-Undang RI Nomor 1 Tahun 2023 tentang KUHPidana
+Tuntutan Hukuman  : 1 (satu) tahun dan 6 (enam) bulan
+Putusan Pidana    : menggunakan kesempatan main judi, yang diadakan tanpa ijin
+Putusan Hukuman   : 1 (satu) Tahun
+Tanggal Putusan   : 7 Juli 2026
+Hakim Ketua       : Sarlota Marselina Suek, S.H.
+Hakim Anggota 1   : Agus Cakra Nugraha, S.H., M.H
+Hakim Anggota 2   : Mochamad Arif Satiyo Widodo, S.H., M.H.
+Panitera          : Kristanto Haroan William Budi, SH.
+Penuntut Umum     : Hendi Wijaya, S.H
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga

@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-337_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (12/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 337/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : Moh. Zainal Arifin Bin Ruslan (alm)
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : “jika terjadi perbarengan beberapa Tindak Pidana yang saling berhubungan sehingga dipandang sebagai perbuatan berlanjut, yang dengan maksud menguntungkan diri sendiri atau orang lain secara melawan hukum dengan memakai nama palsu atau kedudukan palsu, menggunakan tipu muslihat atau rangkaian kata bohong, menggerakkan orang supaya menyerahkan suatu Barang, memberi utang, membuat ” pengakuan utang, atau menghapus piutang
+Tuntutan KUHP     : -
+Tuntutan Hukuman  : 2 (dua) tahun
+Putusan Pidana    : PENGGELAPAN
+Putusan Hukuman   : 1 (satu) Tahun 6 (enam) Bulan
+Tanggal Putusan   : 13 Mei 2026
+Hakim Ketua       : Gede Putra Astawa, S.H., M.H.
+Hakim Anggota 1   : Agus Cakra Nugraha, S.H., M.H.
+Hakim Anggota 2   : Sarlota Marselina Suek, S.H.
+Panitera          : Kristanto Haroan William Budi, S.H.
+Penuntut Umum     : Wicaksono Subekti Rohman, S.H
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga; tuntutan_kuhp: amar Tuntutan nomor 1 tidak memuat Pasal KUHP

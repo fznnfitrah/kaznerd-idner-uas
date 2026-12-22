@@ -1,0 +1,23 @@
+=== ENTITAS TEREKSTRAKSI ===
+File Sumber   : T-564_Pid.B_2026_PN Sby.txt
+Jenis Dokumen : pidana
+Status        : sebagian (13/15 berlaku)
+------------------------------------------------------------
+Nomor Putusan     : 564/Pid.B/2026/PN Sby
+Nama Terdakwa 1   : CALVIN MILANO WIJAYA anak dari HANNY WIJAYA
+Nama Terdakwa 2   : -
+Nama Terdakwa 3   : -
+Tuntutan Pidana   : Penganiayaan
+Tuntutan KUHP     : Pasal 466 Ayat (1) UU No. 1 Tahun 2023 tentang KUHP
+Tuntutan Hukuman  : 5 (Lima) Bulan
+Putusan Pidana    : Penganiayaan
+Putusan Hukuman   : 3 (tiga) bulan
+Tanggal Putusan   : 11 Juni 2026
+Hakim Ketua       : Dr. Nurnaningsih Amriani, S.H., M.H.
+Hakim Anggota 1   : Abu Achmad Sidqi Amsya, S.H.
+Hakim Anggota 2   : Rida Nur Karima, S.H., M.Hum.
+Panitera          : Andi Setyawan, S.H.
+Penuntut Umum     : Galih Riana Putra Intaran, S.H.
+------------------------------------------------------------
+Catatan Kosong:
+nama_terdakwa_2: dokumen ini tidak mempunyai terdakwa kedua/ketiga; nama_terdakwa_3: dokumen ini tidak mempunyai terdakwa kedua/ketiga
